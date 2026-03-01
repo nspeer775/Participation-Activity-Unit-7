@@ -6,3 +6,5 @@ Participation Activity Unit 7
 active: bool = True
 
 while active:
+    if user_input == 'quit':
+        active = False
