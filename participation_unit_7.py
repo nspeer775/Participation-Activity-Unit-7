@@ -14,7 +14,7 @@ while active:
 
     elif not user_input.isalpha():
         print('Topping name can only contain letters!')
-        
+        continue
     else:
         print(f'Adding {user_input} to your pizza!')
 
