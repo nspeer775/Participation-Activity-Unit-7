@@ -11,3 +11,6 @@ while active:
 
     if user_input == 'quit':
         active = False
+
+    else:
+        print(f'Adding {user_input} to your pizza!')
