@@ -6,5 +6,8 @@ Participation Activity Unit 7
 active: bool = True
 
 while active:
+
+    user_input: str = input(f'What topping would you like to add?\n (Enter "quit" to finish.)\n')
+
     if user_input == 'quit':
         active = False
